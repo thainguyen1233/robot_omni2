@@ -24,7 +24,12 @@ if(BUILD_TESTING)
   ament_lint_auto_find_test_dependencies()
 endif()
 install(
-  DIRECTORY urdf meshes launch world
+  DIRECTORY urdf meshes launch world rviz scripts
   DESTINATION share/${PROJECT_NAME}
+)
+
+install(
+  PROGRAMS scripts/goal_follower.py
+  DESTINATION lib/${PROJECT_NAME}
 )
 ament_package()

@@ -18,5 +18,8 @@
   <depend>robot_state_publisher</depend>
 <depend>urdf</depend>
 <depend>gazebo_ros</depend>
+<depend>rviz2</depend>
+<depend>joint_state_publisher</depend>
+<depend>slam_toolbox</depend>
 <!-- nếu dùng xacro: <depend>xacro</depend> -->
 </package>

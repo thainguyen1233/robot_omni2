@@ -1,47 +1,54 @@
-
 <robot name="agv_description">
+  <link name="base_footprint"/>
+
+  <joint name="base_footprint_joint" type="fixed">
+    <parent link="base_footprint"/>
+    <child link="base_link"/>
+    <origin xyz="0 0 0.07571" rpy="0 0 0"/>
+  </joint>
+
   <link name="base_link">
     <inertial>
-      <origin xyz="-0.00702681372011232 0.000578590853447199 0.124693037770015" rpy="0 0 0" />
-      <mass value="3.17884833258893" />
-      <inertia ixx="0.0249019482090416" ixy="-3.72943782245842E-06" ixz="2.14678362141796E-05" iyy="0.0235745379267326" iyz="-1.59729535753116E-06" izz="0.037763209017378" />
+      <origin xyz="0 0 -0.05" rpy="0 0 0" />
+      <mass value="25.0" />
+      <inertia ixx="0.5" ixy="0" ixz="0" iyy="0.5" iyz="0" izz="0.6" />
     </inertial>
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/phamquanghoan/ros2_ws1/src/agv_description/meshes/base_link.STL" />
+        <mesh filename="package://agv_description/meshes/base_link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
       </material>
     </visual>
     <collision>
-      <origin xyz="0 0 0" rpy="0 0 0" />
+      <origin xyz="0 0 0.1" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/phamquanghoan/ros2_ws1/src/agv_description/meshes/base_link.STL" />
+        <box size="0.45 0.45 0.2" />
       </geometry>
     </collision>
   </link>
 
   <link name="thanxe_Link">
     <inertial>
-      <origin xyz="0 -3.46944695195361E-17 0.212930481292316" rpy="0 0 0" />
-      <mass value="0.456743362938566" />
-      <inertia ixx="0.00576187072028643" ixy="1.59211576882992E-18" ixz="9.50662125628143E-18" iyy="0.00576388133958473" iyz="2.24855313921286E-18" izz="0.0023827932155153" />
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.1" />
+      <inertia ixx="0.001" ixy="0" ixz="0" iyy="0.001" iyz="0" izz="0.001" />
     </inertial>
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/phamquanghoan/ros2_ws1/src/agv_description/meshes/thanxe_Link.STL" />
+        <mesh filename="package://agv_description/meshes/thanxe_Link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
       </material>
     </visual>
     <collision>
-      <origin xyz="0 0 0" rpy="0 0 0" />
+      <origin xyz="0 0 0.2" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/phamquanghoan/ros2_ws1/src/agv_description/meshes/thanxe_Link.STL" />
+        <box size="0.4 0.4 0.4" />
       </geometry>
     </collision>
   </link>
@@ -55,23 +62,23 @@
 
   <link name="dexe_Link">
     <inertial>
-      <origin xyz="1.96463402546421E-07 -8.84029113940032E-08 0.00713768852170166" rpy="0 0 0" />
-      <mass value="1.87238570114223" />
-      <inertia ixx="0.0177171824713089" ixy="-4.64720480996665E-08" ixz="2.62799411535032E-09" iyy="0.0166965815939815" iyz="-1.18324266597595E-09" izz="0.0336646114661465" />
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.1" />
+      <inertia ixx="0.001" ixy="0" ixz="0" iyy="0.001" iyz="0" izz="0.001" />
     </inertial>
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/phamquanghoan/ros2_ws1/src/agv_description/meshes/dexe_Link.STL" />
+        <mesh filename="package://agv_description/meshes/dexe_Link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
       </material>
     </visual>
     <collision>
-      <origin xyz="0 0 0" rpy="0 0 0" />
+      <origin xyz="0 0 0.01" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/phamquanghoan/ros2_ws1/src/agv_description/meshes/dexe_Link.STL" />
+        <box size="0.45 0.45 0.02" />
       </geometry>
     </collision>
   </link>
@@ -85,23 +92,23 @@
 
   <link name="lidarhinson_Link">
     <inertial>
-      <origin xyz="-0.106244692194283 0.00336483429501409 0.394999649360395" rpy="0 0 0" />
-      <mass value="0.518060974210025" />
-      <inertia ixx="0.000578963086828199" ixy="-3.39321270952335E-07" ixz="2.22745546415152E-05" iyy="0.000598075138067305" iyz="3.51932811099038E-07" izz="0.000491691849571917" />
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.1" />
+      <inertia ixx="0.001" ixy="0" ixz="0" iyy="0.001" iyz="0" izz="0.001" />
     </inertial>
     <visual>
       <origin xyz="0 0 -0.445" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/phamquanghoan/ros2_ws1/src/agv_description/meshes/lidarhinson_Link.STL" />
+        <mesh filename="package://agv_description/meshes/lidarhinson_Link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
       </material>
     </visual>
     <collision>
-      <origin xyz="0 0 -0.445" rpy="0 0 0" />
+      <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/phamquanghoan/ros2_ws1/src/agv_description/meshes/lidarhinson_Link.STL" />
+        <cylinder radius="0.05" length="0.05" />
       </geometry>
     </collision>
   </link>
@@ -112,7 +119,7 @@
       
       <always_on>true</always_on>
       <visualize>true</visualize>
-      <update_rate>5</update_rate>
+      <update_rate>10</update_rate>
       <ray>
         <scan>
           <horizontal>
@@ -152,14 +159,14 @@
 
   <link name="camera_Link">
     <inertial>
-      <origin xyz="0.24257009592268 -0.0033429202727235 -0.075" rpy="0 0 0" />
-      <mass value="0.11159844949343" />
-      <inertia ixx="0.000150654931689169" ixy="-2.48154183765908E-21" ixz="1.74094679071848E-22" iyy="1.64063681354052E-05" iyz="1.04996792420064E-21" izz="0.000151170744164733" />
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.01" />
+      <inertia ixx="0.0001" ixy="0" ixz="0" iyy="0.0001" iyz="0" izz="0.0001" />
     </inertial>
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/phamquanghoan/ros2_ws1/src/agv_description/meshes/camera_Link.STL" />
+        <mesh filename="package://agv_description/meshes/camera_Link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
@@ -168,7 +175,7 @@
     <collision>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/phamquanghoan/ros2_ws1/src/agv_description/meshes/camera_Link.STL" />
+        <box size="0.05 0.05 0.05" />
       </geometry>
     </collision>
   </link>
@@ -180,25 +187,33 @@
     <axis xyz="0 0 0" />
   </joint>
 
+  <link name="camera_link_optical"></link>
+
+  <joint name="camera_optical_joint" type="fixed">
+    <origin xyz="0 0 0" rpy="-1.57079632679 0 -1.57079632679" />
+    <parent link="camera_Link" />
+    <child link="camera_link_optical" />
+  </joint>
+
   <link name="hopdungmach_Link">
     <inertial>
-      <origin xyz="0.0801816768431081 0.000437284508830849 0.182544121519041" rpy="0 0 0" />
-      <mass value="0.220059844804682" />
-      <inertia ixx="0.000693276998928839" ixy="-3.34364450340798E-06" ixz="-8.09346421460504E-07" iyy="0.000499593486963758" iyz="-1.94804492596658E-06" izz="0.00107294174197964" />
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <mass value="0.1" />
+      <inertia ixx="0.001" ixy="0" ixz="0" iyy="0.001" iyz="0" izz="0.001" />
     </inertial>
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/phamquanghoan/ros2_ws1/src/agv_description/meshes/hopdungmach_Link.STL" />
+        <mesh filename="package://agv_description/meshes/hopdungmach_Link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
       </material>
     </visual>
     <collision>
-      <origin xyz="0 0 0" rpy="0 0 0" />
+      <origin xyz="0 0 0.1" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/phamquanghoan/ros2_ws1/src/agv_description/meshes/hopdungmach_Link.STL" />
+        <box size="0.2 0.2 0.2" />
       </geometry>
     </collision>
   </link>
@@ -219,7 +234,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/phamquanghoan/ros2_ws1/src/agv_description/meshes/banhxe1_Link.STL" />
+        <mesh filename="package://agv_description/meshes/banhxe1_Link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -238,7 +253,7 @@
     <parent link="base_link" />
     <child link="banhxe1_Link" />
     <axis xyz="0 1 0" />
-    <dynamics damping="0.001" friction="0.001" /> 
+    <dynamics damping="0.1" friction="0.1" /> 
   </joint>
 
   <link name="banhxe2_Link">
@@ -250,7 +265,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/phamquanghoan/ros2_ws1/src/agv_description/meshes/banhxe2_Link.STL" />
+        <mesh filename="package://agv_description/meshes/banhxe2_Link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -269,7 +284,7 @@
     <parent link="base_link" />
     <child link="banhxe2_Link" />
     <axis xyz="0 1 0" />
-    <dynamics damping="0.001" friction="0.001" />
+    <dynamics damping="0.1" friction="0.1" />
   </joint>
 
   <link name="banhxe3_Link">
@@ -281,7 +296,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/phamquanghoan/ros2_ws1/src/agv_description/meshes/banhxe3_Link.STL" />
+        <mesh filename="package://agv_description/meshes/banhxe3_Link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -300,7 +315,7 @@
     <parent link="base_link" />
     <child link="banhxe3_Link" />
     <axis xyz="0 1 0" />
-    <dynamics damping="0.001" friction="0.001" />
+    <dynamics damping="0.1" friction="0.1" />
   </joint>
 
   <link name="banhxe4_Link">
@@ -312,7 +327,7 @@
     <visual>
       <origin xyz="0 0 0" rpy="0 0 0" />
       <geometry>
-        <mesh filename="file:///home/phamquanghoan/ros2_ws1/src/agv_description/meshes/banhxe4_Link.STL" />
+        <mesh filename="package://agv_description/meshes/banhxe4_Link.STL" />
       </geometry>
       <material name="">
         <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
@@ -331,8 +346,31 @@
     <parent link="base_link" />
     <child link="banhxe4_Link" />
     <axis xyz="0 1 0" />
-    <dynamics damping="0.001" friction="0.001" />
+    <dynamics damping="0.1" friction="0.1" />
   </joint>
+
+  <gazebo reference="camera_Link">
+    <sensor name="camera" type="camera">
+      <pose>0 0 0 0 0 0</pose>
+      <visualize>false</visualize>
+      <update_rate>30.0</update_rate>
+      <camera name="head">
+        <horizontal_fov>1.089</horizontal_fov>
+        <image>
+          <width>640</width>
+          <height>480</height>
+          <format>R8G8B8</format>
+        </image>
+        <clip>
+          <near>0.05</near>
+          <far>8.0</far>
+        </clip>
+      </camera>
+      <plugin name="camera_controller" filename="libgazebo_ros_camera.so">
+        <frame_name>camera_link_optical</frame_name>
+      </plugin>
+    </sensor>
+  </gazebo>
 
   <gazebo>
     <plugin name="omni_controller" filename="libgazebo_ros_planar_move.so">
@@ -342,7 +380,7 @@
       </ros>
       <update_rate>100</update_rate>
       <publish_rate>30</publish_rate>
-      <robot_base_frame>base_link</robot_base_frame>
+      <robot_base_frame>base_footprint</robot_base_frame>
       <covariance_x>0.0001</covariance_x>
       <covariance_y>0.0001</covariance_y>
       <covariance_yaw>0.01</covariance_yaw>
@@ -367,7 +405,7 @@
 
   <gazebo reference="banhxe1_Link">
     <mu1>1.0</mu1>
-    <mu2>0.0</mu2>
+    <mu2>1.0</mu2>
     <kp>1000000.0</kp>
     <kd>100.0</kd>
     <minDepth>0.001</minDepth>
@@ -376,7 +414,7 @@
 
   <gazebo reference="banhxe2_Link">
     <mu1>1.0</mu1>
-    <mu2>0.0</mu2>
+    <mu2>1.0</mu2>
     <kp>1000000.0</kp>
     <kd>100.0</kd>
     <minDepth>0.001</minDepth>
@@ -385,7 +423,7 @@
 
   <gazebo reference="banhxe3_Link">
     <mu1>1.0</mu1>
-    <mu2>0.0</mu2>
+    <mu2>1.0</mu2>
     <kp>1000000.0</kp>
     <kd>100.0</kd>
     <minDepth>0.001</minDepth>
@@ -394,7 +432,7 @@
 
   <gazebo reference="banhxe4_Link">
     <mu1>1.0</mu1>
-    <mu2>0.0</mu2>
+    <mu2>1.0</mu2>
     <kp>1000000.0</kp>
     <kd>100.0</kd>
     <minDepth>0.001</minDepth>
